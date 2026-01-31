@@ -1,0 +1,5 @@
+Build/
+.vscode/
+.cache/
+Shader/*.spv
+game

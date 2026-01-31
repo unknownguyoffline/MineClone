@@ -1,0 +1,6 @@
+[submodule "Engine/Libraries/glfw"]
+	path = Engine/Libraries/glfw
+	url = https://github.com/glfw/glfw.git
+[submodule "Engine/Libraries/glm"]
+	path = Engine/Libraries/glm
+	url = https://github.com/g-truc/glm.git

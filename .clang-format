@@ -1,0 +1,8 @@
+BasedOnStyle: Microsoft
+ColumnLimit: 1000
+BinPackArguments: false
+BinPackParameters: false
+BinPackLongBracedList: false
+AllowAllConstructorInitializersOnNextLine: true
+Cpp11BracedListStyle: false
+AllowShortFunctionsOnASingleLine: All
